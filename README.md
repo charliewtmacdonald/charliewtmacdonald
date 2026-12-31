@@ -4,7 +4,7 @@
 
 ## Selected projects
 
-**[Adaptive sim racing wheel](https://www.charliemacdonald.ca/projects/adaptive-sim-racing-wheel/)**  
+**[Adaptive sim racing wheel](https://www.charliemacdonald.ca/projects/adaptive-sim-racing-wheel/)** · [Arduino firmware](https://github.com/charliewtmacdonald/adaptive-sim-racing-wheel)  
 For my MSc dissertation, I built a steering wheel that lets drivers control the throttle and brake by hand. Hall effect sensors measure paddle travel, and an Arduino Pro Micro sends those inputs to the simulator over USB.
 
 **[Silverstone race simulation](https://www.charliemacdonald.ca/projects/silverstone/)**  
